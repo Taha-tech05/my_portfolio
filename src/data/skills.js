@@ -5,8 +5,8 @@ export const skillLayers = [
   { name: "Backend", items: ["Node.js", "Express", "FastAPI", "Socket.io"] },
   { name: "Languages", items: ["Python", "C++", "C#", "Java", ".NET", "JavaFX"] },
   { name: "Data", items: ["PostgreSQL", "SQL Server"] },
-  { name: "AI / ML", items: ["PyTorch", "Transformers", "LoRA", "ONNX", "Optuna", "scikit-learn", "Pandas", "Gemini API", "Multi-Agent AI", "Streamlit"] },
-  { name: "Tools", items: ["Docker", "Selenium", "BeautifulSoup"] },
+  { name: "AI / ML", items: ["PyTorch", "Transformers", "LoRA", "QLoRA", "ONNX", "Optuna", "scikit-learn", "Pandas", "Gemini API", "Multi-Agent AI", "Streamlit"] },
+  { name: "Tools", items: ["Docker", "Playwright", "Selenium", "BeautifulSoup"] },
 ];
 
 const allNodes = new Set(skillLayers.flatMap((l) => l.items));

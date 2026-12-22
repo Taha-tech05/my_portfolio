@@ -9,11 +9,11 @@ export const profile = {
   linkedin: "https://linkedin.com/in/taha-irfan05",
   linkedinLabel: "linkedin.com/in/taha-irfan05",
   intro:
-    "Computer Science student at FAST‑NUCES Islamabad, passionate about full‑stack web development, AI/ML systems, and scalable, user‑focused applications.",
-  bio: "I'm Muhammad Taha Irfan, a Computer Science student at FAST NUCES Islamabad with a passion for building impactful digital solutions. My interests span full-stack web development, database systems, and machine learning, where I enjoy turning complex problems into scalable, user-focused applications.",
+    "Computer Science student at FAST‑NUCES Islamabad and Full‑Stack Developer building scalable web apps and AI‑driven systems with React, Next.js, Node.js, PostgreSQL, C++ and Python.",
+  bio: "I'm Muhammad Taha Irfan, a results-driven Computer Science student at FAST NUCES Islamabad (CGPA 3.75/4.0) and Full-Stack Developer. I architect scalable web applications with React.js, Next.js and Node.js, with deep proficiency in PostgreSQL, C++ and Python. I'm experienced across the Machine Learning lifecycle (data preprocessing, model fine-tuning, evaluation) and in integrating intelligent agents into high-performance systems. A proactive builder, I merge 3D visualizations with clean code to solve complex, unstructured problems through collaborative research.",
   metrics: [
-    { num: "5", label: "role-based dashboards in production CMS" },
-    { num: "200+", label: "students served via research platform" },
+    { num: "96%", label: "fewer DB round-trips in production CMS" },
+    { num: "800+", label: "automated tests validating the platform" },
     { num: String(projects.length), label: "projects built" },
   ],
   focus: [
