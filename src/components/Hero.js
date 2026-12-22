@@ -14,10 +14,7 @@ function BootLine({ lowMotion }) {
   const [skip, setSkip] = useState(true);
 
   useEffect(() => {
-    let seen = false;
-    try { seen = sessionStorage.getItem("boot-seen") === "1"; } catch {}
-    if (lowMotion || seen) return;
-    try { sessionStorage.setItem("boot-seen", "1"); } catch {}
+    if (lowMotion) return;
     setSkip(false);
     const timers = [];
     const later = (fn, ms) => timers.push(setTimeout(fn, ms));
@@ -52,13 +49,21 @@ export default function Hero() {
   const { lowMotion } = useUI();
   return (
     <section className="hero" id="hero" aria-label="Introduction">
+      <div className="hero-grid" aria-hidden="true" />
       <BootLine lowMotion={lowMotion} />
-      <Reveal as="h1" className="headline">Hello 👋 I&apos;m {profile.name}</Reveal>
-      <Reveal as="p" className="subtext">{profile.intro}</Reveal>
+      <Reveal className="hero-meta">
+        <span>FULL-STACK · APPLIED AI</span>
+        <span>ISLAMABAD, PK · 2027</span>
+      </Reveal>
+      <Reveal as="h1" className="display">
+        <span className="display-line">MUHAMMAD</span>
+        <span className="display-line display-accent">TAHA IRFAN</span>
+      </Reveal>
+      <Reveal as="p" className="subtext">
+        Final-year CS student at FAST-NUCES building full-stack web platforms, applied AI systems, and offline 3D tutoring tools.
+      </Reveal>
       <Reveal className="hero-cta-row">
-        <a className="btn btn-primary" href="/cv.pdf" download="Muhammad_Taha_Irfan_CV.pdf">
-          $ Download CV
-        </a>
+        <a className="btn btn-primary" href="/cv.pdf" download="Muhammad_Taha_Irfan_CV.pdf">$ Download CV</a>
         <a className="export-pill" href={profile.github} target="_blank" rel="noopener noreferrer">{"export { github }"}</a>
         <a className="export-pill" href={profile.linkedin} target="_blank" rel="noopener noreferrer">{"export { linkedin }"}</a>
       </Reveal>
